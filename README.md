@@ -1,3 +1,20 @@
+# Computer Science portfolio · Andrew Brannan
+
+Selected coursework from Southern New Hampshire University, where I am pursuing a BS in Project Management for STEM with Computer Science coursework. The reflections below explain the decisions behind each artifact.
+
+| Coursework | Artifact |
+| --- | --- |
+| CS 300 · Data structures | [C++ advising catalog](CS-300%20Portfolio%20entry/ProjectTwo.cpp) and [design analysis](CS-300%20Portfolio%20entry/Andrew%20Brannan%20Project%20One.docx) |
+| CS 305 · Software security | [Artemis Financial security project](Andrew%20Brannan%20CS%20305%20Project%20Two%20.docx) |
+| CS 255 · Systems analysis | [DriverPass requirements](CS%20255%20Andrew%20Brannan%20Business%20Requirements%20Document.docx) and [system design](Andrew%20Brannan%20CS%20255%20System%20Design%20Document.docx) |
+| CS 250 · Software lifecycle | [SNHU Travel agile retrospective](Andrew%20Brannan%20SNHU%20Travel%20Agile%20Retrospective.docx) |
+| CS 210 · Programming languages | [C++ frequency analysis](main.cpp) and [project documentation](CS210_Project_Three_Documentation.docx) |
+| CS 230 · Operating platforms | [Software design document](Mark%20Brannan%20CS%20230%20Module%207%20Project%20Three%20Software%20Design.docx) |
+
+For examples of how I apply these skills in shipped software, see [ShopGuard CI](https://github.com/GodParticle72774/shopguard-ci-action) and [Policy Shield](https://github.com/GodParticle72774/policy-shield-action).
+
+## Course reflections
+
 CS-305 Software Security
 Artemis Financial Practices for Secure Software Summary
 
