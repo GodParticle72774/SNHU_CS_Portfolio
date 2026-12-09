@@ -1,4 +1,4 @@
-# Computer Science portfolio · Andrew Brannan
+# Computer Science portfolio · M.A.B.
 
 Selected coursework from Southern New Hampshire University, where I am pursuing a BS in Project Management for STEM with Computer Science coursework. The reflections below explain the decisions behind each artifact.
 
