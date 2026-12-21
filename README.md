@@ -12,6 +12,7 @@ Selected coursework from Southern New Hampshire University, where I am pursuing 
 | CS 230 · Operating platforms | Software design document |
 
 - [CS-320: Software Testing, Automation, and Quality Assurance](./CS-320/) — Contact Service JUnit 5 tests, Project Two Summary and Reflections Report, and course reflection
+- [CS-330: Computational Graphics and Visualization](./CS-330/) — 3D Desk Workspace Scene archive, Design Decisions document, and course reflection
 
 ## Formal verification and automated theorem proving
 
