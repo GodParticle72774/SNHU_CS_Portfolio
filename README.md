@@ -11,6 +11,8 @@ Selected coursework from Southern New Hampshire University, where I am pursuing 
 | CS 210 · Programming languages | [C++ frequency analysis](main.cpp) and [project documentation](CS210_Project_Three_Documentation.docx) |
 | CS 230 · Operating platforms | Software design document |
 
+- [CS-320: Software Testing, Automation, and Quality Assurance](./CS-320/) — Contact Service JUnit 5 tests, Project Two Summary and Reflections Report, and course reflection
+
 ## Formal verification and automated theorem proving
 
 I contributed 11 merged Lean 4 pull requests to [Open Math Agents](https://github.com/lefttosolve2/open-math-agents). The changes formalize individual steps in three open-problem tracks.

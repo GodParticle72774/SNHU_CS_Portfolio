@@ -1,0 +1,12 @@
+# CS-320: Software Testing, Automation, and Quality Assurance
+
+This folder includes the Contact Service files from Project One (`Contact.java`, `ContactService.java`, `ContactTest.java`, and `ContactServiceTest.java`) along with my Project Two Summary and Reflections Report.
+
+## How can I ensure that my code, program, or software is functional and secure?
+Making sure software works and stays secure starts with treating testing as part of development instead of something tacked on at the end. In this course, I relied on JUnit 5 unit tests to verify both normal behavior and the ugly edge cases, like null values, empty strings, and character length limits. Checking those boundaries directly with `assertThrows` makes sure bad data gets blocked before it can corrupt application state or trigger a crash. Reusing setter methods for validation also keeps the rules in one place so security checks don't get bypassed when fields are updated later. Beyond unit tests, keeping methods small and aiming for full branch coverage helps catch hidden logic flaws before code ever ships.
+
+## How do I interpret user needs and incorporate them into a program?
+I start by breaking written requirements down into concrete rules and constraints before touching the keyboard. For the Contact Service, that meant pulling out every detail about required fields, maximum character lengths, non-null rules, and unique IDs, then mapping each one directly to a validation check and a matching test case. Whenever a requirement feels a little open-ended, I think about how a real user or another service might pass unexpected input into it. Turning those needs into clear, testable criteria early keeps the finished code aligned with what the user actually asked for rather than what I assumed they meant.
+
+## How do I approach designing software?
+I like to design from the data and behavior outward, keeping responsibilities separated so the code stays easy to read and test. In Project One, that meant letting the `Contact` class own its own field validation while `ContactService` handled storage and CRUD operations using a `HashMap` for fast lookups. Starting with a simple, modular layout makes it much easier to track down bugs when a test fails and add features without breaking everything else. Once the core structure is working, I clean it up through testing and feedback, pulling repeated setup code into `@BeforeEach` methods and making sure each function sticks to one clear job.
